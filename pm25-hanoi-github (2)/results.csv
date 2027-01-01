@@ -1,0 +1,43 @@
+horizon,split,model,delta,rmse_mean,rmse_std,mae_mean,mae_std
+1,test,Persistence,False,9.66,,7.45,
+1,test,Random Forest,False,7.95,0.01,6.09,0.01
+1,test,Random Forest,True,8.13,0.02,6.12,0.02
+1,test,Ridge,False,8.64,0.0,6.68,0.0
+1,test,Ridge,True,8.63,0.0,6.66,0.0
+1,test,XGBoost,False,7.8,0.02,6.05,0.02
+1,test,XGBoost,True,7.64,0.03,5.84,0.05
+1,val,Persistence,False,9.25,,7.16,
+1,val,Random Forest,False,8.05,0.02,6.26,0.02
+1,val,Random Forest,True,7.98,0.03,6.14,0.02
+1,val,Ridge,False,7.94,0.0,6.11,0.0
+1,val,Ridge,True,7.94,0.0,6.11,0.0
+1,val,XGBoost,False,7.89,0.05,6.14,0.03
+1,val,XGBoost,True,7.84,0.03,6.06,0.04
+6,test,Persistence,False,17.9,,13.48,
+6,test,Random Forest,False,17.43,0.16,13.39,0.1
+6,test,Random Forest,True,16.34,0.06,12.7,0.06
+6,test,Ridge,False,19.03,0.0,15.35,0.0
+6,test,Ridge,True,18.45,0.0,14.7,0.0
+6,test,XGBoost,False,16.73,0.1,13.04,0.08
+6,test,XGBoost,True,15.97,0.14,12.46,0.15
+6,val,Persistence,False,19.35,,14.71,
+6,val,Random Forest,False,17.67,0.05,13.49,0.03
+6,val,Random Forest,True,17.29,0.07,13.19,0.03
+6,val,Ridge,False,16.61,0.0,12.38,0.0
+6,val,Ridge,True,16.87,0.0,12.56,0.0
+6,val,XGBoost,False,17.25,0.04,13.16,0.06
+6,val,XGBoost,True,17.08,0.13,12.98,0.12
+24,test,Persistence,False,16.64,,12.46,
+24,test,Random Forest,False,14.86,0.02,11.67,0.03
+24,test,Random Forest,True,14.56,0.05,11.23,0.06
+24,test,Ridge,False,15.7,0.0,12.4,0.0
+24,test,Ridge,True,15.46,0.0,12.17,0.0
+24,test,XGBoost,False,15.79,0.52,12.85,0.59
+24,test,XGBoost,True,14.81,0.12,11.59,0.22
+24,val,Persistence,False,18.43,,13.37,
+24,val,Random Forest,False,17.03,0.13,13.43,0.13
+24,val,Random Forest,True,16.6,0.01,12.73,0.04
+24,val,Ridge,False,17.08,0.0,13.15,0.0
+24,val,Ridge,True,17.22,0.0,13.19,0.0
+24,val,XGBoost,False,17.55,0.45,14.14,0.48
+24,val,XGBoost,True,16.24,0.05,12.3,0.1
